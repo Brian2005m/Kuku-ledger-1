@@ -1,0 +1,1194 @@
+{
+  "operations": {
+    "layers": {
+      "profile": {
+        "farmName": "Greenridge Layer Farm",
+        "location": "Limuru, Kiambu County",
+        "farmSize": "3.5 Acres · 2 Layer Houses",
+        "contactPhone": "+254 712 348 920",
+        "contactEmail": "operations@greenridgepoultry.ke",
+        "establishmentDate": "2023-04-15",
+        "currency": "KES"
+      },
+      "flock": {
+        "flockName": "Batch B-24 · Isa Brown Layers",
+        "initialCount": 500,
+        "arrivalDate": "2026-10-24",
+        "events": [
+          {
+            "id": "flock-ev-1",
+            "date": "2026-10-24",
+            "type": "arrival",
+            "quantity": 500,
+            "reason": "Initial batch placement from certified hatchery",
+            "createdAt": "2026-10-24T09:00:00Z"
+          },
+          {
+            "id": "flock-ev-2",
+            "date": "2026-11-05",
+            "type": "mortality",
+            "quantity": 5,
+            "reason": "Early brooding weakness",
+            "createdAt": "2026-11-05T08:00:00Z"
+          },
+          {
+            "id": "flock-ev-3",
+            "date": "2026-11-22",
+            "type": "mortality",
+            "quantity": 4,
+            "reason": "Heat stress during midday peak",
+            "createdAt": "2026-11-22T16:00:00Z"
+          },
+          {
+            "id": "flock-ev-4",
+            "date": "2026-11-28",
+            "type": "removal",
+            "quantity": 3,
+            "reason": "Culled non-performing birds",
+            "createdAt": "2026-11-28T10:30:00Z"
+          }
+        ]
+      },
+      "activities": [
+        {
+          "id": "act-seed-1",
+          "title": "Sanitize water drinkers & lines",
+          "description": "Flush automatic nipple lines and disinfect bell drinkers across House 1 & 2.",
+          "date": "2026-12-06",
+          "time": "07:30",
+          "completed": false,
+          "createdAt": "2026-12-05T08:00:00Z"
+        },
+        {
+          "id": "act-seed-2",
+          "title": "Restock Layers Mash from mill",
+          "description": "Collect 10 x 50kg bags of high-calcium layers mash before morning feed.",
+          "date": "2026-12-07",
+          "time": "09:00",
+          "completed": false,
+          "createdAt": "2026-12-05T08:00:00Z"
+        },
+        {
+          "id": "act-seed-3",
+          "title": "Deep litter turning & lime dusting",
+          "description": "Turn wood shavings and apply agricultural lime near doorway zones.",
+          "date": "2026-12-09",
+          "time": "14:00",
+          "completed": false,
+          "createdAt": "2026-12-05T08:00:00Z"
+        },
+        {
+          "id": "act-seed-4",
+          "title": "Weekly egg tray inspection",
+          "description": "Wash reusable plastic egg crates and verify grading scales.",
+          "date": "2026-12-04",
+          "time": "16:00",
+          "completed": true,
+          "createdAt": "2026-12-03T08:00:00Z"
+        }
+      ],
+      "dailyEggQuota": 420,
+      "eggRecords": [
+        {
+          "id": "egg-seed-10",
+          "date": "2026-11-25",
+          "quota": 420,
+          "actualEggs": 368,
+          "notes": "",
+          "createdAt": "2026-11-25T08:30:00Z"
+        },
+        {
+          "id": "egg-seed-9",
+          "date": "2026-11-26",
+          "quota": 420,
+          "actualEggs": 374,
+          "notes": "",
+          "createdAt": "2026-11-26T08:30:00Z"
+        },
+        {
+          "id": "egg-seed-8",
+          "date": "2026-11-27",
+          "quota": 420,
+          "actualEggs": 381,
+          "notes": "",
+          "createdAt": "2026-11-27T08:30:00Z"
+        },
+        {
+          "id": "egg-seed-7",
+          "date": "2026-11-28",
+          "quota": 420,
+          "actualEggs": 379,
+          "notes": "",
+          "createdAt": "2026-11-28T08:30:00Z"
+        },
+        {
+          "id": "egg-seed-6",
+          "date": "2026-11-29",
+          "quota": 420,
+          "actualEggs": 392,
+          "notes": "",
+          "createdAt": "2026-11-29T08:30:00Z"
+        },
+        {
+          "id": "egg-seed-5",
+          "date": "2026-11-30",
+          "quota": 420,
+          "actualEggs": 388,
+          "notes": "",
+          "createdAt": "2026-11-30T08:30:00Z"
+        },
+        {
+          "id": "egg-seed-4",
+          "date": "2026-12-01",
+          "quota": 420,
+          "actualEggs": 395,
+          "notes": "",
+          "createdAt": "2026-12-01T08:30:00Z"
+        },
+        {
+          "id": "egg-seed-3",
+          "date": "2026-12-02",
+          "quota": 420,
+          "actualEggs": 402,
+          "notes": "Morning collection steady across House A & B",
+          "createdAt": "2026-12-02T08:30:00Z"
+        },
+        {
+          "id": "egg-seed-2",
+          "date": "2026-12-03",
+          "quota": 420,
+          "actualEggs": 396,
+          "notes": "",
+          "createdAt": "2026-12-03T08:30:00Z"
+        },
+        {
+          "id": "egg-seed-1",
+          "date": "2026-12-04",
+          "quota": 420,
+          "actualEggs": 405,
+          "notes": "",
+          "createdAt": "2026-12-04T08:30:00Z"
+        }
+      ],
+      "sales": [
+        {
+          "id": "sale-seed-10",
+          "date": "2026-11-25",
+          "cratesSold": 11,
+          "pricePerCrate": 450,
+          "totalAmount": 4950,
+          "buyer": "Kiambu Fresh Mart",
+          "notes": "",
+          "createdAt": "2026-11-25T15:00:00Z"
+        },
+        {
+          "id": "sale-seed-9",
+          "date": "2026-11-26",
+          "cratesSold": 12,
+          "pricePerCrate": 450,
+          "totalAmount": 5400,
+          "buyer": "Local Wholesale",
+          "notes": "",
+          "createdAt": "2026-11-26T15:00:00Z"
+        },
+        {
+          "id": "sale-seed-8",
+          "date": "2026-11-27",
+          "cratesSold": 12,
+          "pricePerCrate": 450,
+          "totalAmount": 5400,
+          "buyer": "Kiambu Fresh Mart",
+          "notes": "",
+          "createdAt": "2026-11-27T15:00:00Z"
+        },
+        {
+          "id": "sale-seed-7",
+          "date": "2026-11-28",
+          "cratesSold": 11,
+          "pricePerCrate": 450,
+          "totalAmount": 4950,
+          "buyer": "Local Wholesale",
+          "notes": "",
+          "createdAt": "2026-11-28T15:00:00Z"
+        },
+        {
+          "id": "sale-seed-6",
+          "date": "2026-11-29",
+          "cratesSold": 13,
+          "pricePerCrate": 450,
+          "totalAmount": 5850,
+          "buyer": "Kiambu Fresh Mart",
+          "notes": "",
+          "createdAt": "2026-11-29T15:00:00Z"
+        },
+        {
+          "id": "sale-seed-5",
+          "date": "2026-11-30",
+          "cratesSold": 12,
+          "pricePerCrate": 450,
+          "totalAmount": 5400,
+          "buyer": "Local Wholesale",
+          "notes": "",
+          "createdAt": "2026-11-30T15:00:00Z"
+        },
+        {
+          "id": "sale-seed-4",
+          "date": "2026-12-01",
+          "cratesSold": 13,
+          "pricePerCrate": 450,
+          "totalAmount": 5850,
+          "buyer": "Kiambu Fresh Mart",
+          "notes": "",
+          "createdAt": "2026-12-01T15:00:00Z"
+        },
+        {
+          "id": "sale-seed-3",
+          "date": "2026-12-02",
+          "cratesSold": 13,
+          "pricePerCrate": 450,
+          "totalAmount": 5850,
+          "buyer": "Local Wholesale",
+          "notes": "",
+          "createdAt": "2026-12-02T15:00:00Z"
+        },
+        {
+          "id": "sale-seed-2",
+          "date": "2026-12-03",
+          "cratesSold": 12,
+          "pricePerCrate": 450,
+          "totalAmount": 5400,
+          "buyer": "Kiambu Fresh Mart",
+          "notes": "",
+          "createdAt": "2026-12-03T15:00:00Z"
+        },
+        {
+          "id": "sale-seed-1",
+          "date": "2026-12-04",
+          "cratesSold": 13,
+          "pricePerCrate": 450,
+          "totalAmount": 5850,
+          "buyer": "Local Wholesale",
+          "notes": "",
+          "createdAt": "2026-12-04T15:00:00Z"
+        }
+      ],
+      "feedPurchases": [
+        {
+          "id": "feed-pur-1",
+          "date": "2026-11-23",
+          "feedType": "Layers Mash",
+          "quantityKg": 500,
+          "totalCost": 27500,
+          "supplier": "Unga Farm Care Depot",
+          "createdAt": "2026-11-23T10:00:00Z"
+        },
+        {
+          "id": "feed-pur-2",
+          "date": "2026-12-01",
+          "feedType": "Layers Mash",
+          "quantityKg": 350,
+          "totalCost": 19250,
+          "supplier": "Unga Farm Care Depot",
+          "createdAt": "2026-12-01T11:20:00Z"
+        }
+      ],
+      "feedConsumptions": [
+        {
+          "id": "feed-cons-seed-10",
+          "date": "2026-11-25",
+          "feedType": "Layers Mash",
+          "quantityKg": 58,
+          "notes": "Morning & afternoon feeding",
+          "createdAt": "2026-11-25T17:00:00Z"
+        },
+        {
+          "id": "feed-cons-seed-9",
+          "date": "2026-11-26",
+          "feedType": "Layers Mash",
+          "quantityKg": 55,
+          "notes": "Morning & afternoon feeding",
+          "createdAt": "2026-11-26T17:00:00Z"
+        },
+        {
+          "id": "feed-cons-seed-8",
+          "date": "2026-11-27",
+          "feedType": "Layers Mash",
+          "quantityKg": 55,
+          "notes": "Morning & afternoon feeding",
+          "createdAt": "2026-11-27T17:00:00Z"
+        },
+        {
+          "id": "feed-cons-seed-7",
+          "date": "2026-11-28",
+          "feedType": "Layers Mash",
+          "quantityKg": 58,
+          "notes": "Morning & afternoon feeding",
+          "createdAt": "2026-11-28T17:00:00Z"
+        },
+        {
+          "id": "feed-cons-seed-6",
+          "date": "2026-11-29",
+          "feedType": "Layers Mash",
+          "quantityKg": 55,
+          "notes": "Morning & afternoon feeding",
+          "createdAt": "2026-11-29T17:00:00Z"
+        },
+        {
+          "id": "feed-cons-seed-5",
+          "date": "2026-11-30",
+          "feedType": "Layers Mash",
+          "quantityKg": 55,
+          "notes": "Morning & afternoon feeding",
+          "createdAt": "2026-11-30T17:00:00Z"
+        },
+        {
+          "id": "feed-cons-seed-4",
+          "date": "2026-12-01",
+          "feedType": "Layers Mash",
+          "quantityKg": 58,
+          "notes": "Morning & afternoon feeding",
+          "createdAt": "2026-12-01T17:00:00Z"
+        },
+        {
+          "id": "feed-cons-seed-3",
+          "date": "2026-12-02",
+          "feedType": "Layers Mash",
+          "quantityKg": 55,
+          "notes": "Morning & afternoon feeding",
+          "createdAt": "2026-12-02T17:00:00Z"
+        },
+        {
+          "id": "feed-cons-seed-2",
+          "date": "2026-12-03",
+          "feedType": "Layers Mash",
+          "quantityKg": 55,
+          "notes": "Morning & afternoon feeding",
+          "createdAt": "2026-12-03T17:00:00Z"
+        },
+        {
+          "id": "feed-cons-seed-1",
+          "date": "2026-12-04",
+          "feedType": "Layers Mash",
+          "quantityKg": 58,
+          "notes": "Morning & afternoon feeding",
+          "createdAt": "2026-12-04T17:00:00Z"
+        }
+      ],
+      "treatments": [
+        {
+          "id": "tr-seed-1",
+          "name": "Marek’s & Hatchery Vaccination",
+          "type": "vaccination",
+          "ageValue": 1,
+          "ageUnit": "days",
+          "notes": "Administered on arrival day via subcutaneous injection.",
+          "estimatedCost": 2500,
+          "completed": true,
+          "actualDateAdministered": "2026-10-25",
+          "actualCost": 2500,
+          "createdAt": "2026-10-24T10:00:00Z"
+        },
+        {
+          "id": "tr-seed-2",
+          "name": "Gumboro (IBD) Booster Vaccine",
+          "type": "vaccination",
+          "ageValue": 21,
+          "ageUnit": "days",
+          "notes": "Administered via drinking water after 2-hour water withdrawal.",
+          "estimatedCost": 3200,
+          "completed": true,
+          "actualDateAdministered": "2026-11-14",
+          "actualCost": 3100,
+          "createdAt": "2026-10-24T10:00:00Z"
+        },
+        {
+          "id": "tr-seed-3",
+          "name": "Fowl Typhoid & Deworming",
+          "type": "medication",
+          "ageValue": 44,
+          "ageUnit": "days",
+          "notes": "Oral piperazine dewormer + vitamin pack in morning water.",
+          "estimatedCost": 2800,
+          "completed": false,
+          "actualDateAdministered": null,
+          "actualCost": null,
+          "createdAt": "2026-10-24T10:00:00Z"
+        },
+        {
+          "id": "tr-seed-4",
+          "name": "Newcastle Disease Booster (Lasota)",
+          "type": "vaccination",
+          "ageValue": 8,
+          "ageUnit": "weeks",
+          "notes": "Eye drop or clean non-chlorinated drinking water administration.",
+          "estimatedCost": 3500,
+          "completed": false,
+          "actualDateAdministered": null,
+          "actualCost": null,
+          "createdAt": "2026-10-24T10:00:00Z"
+        }
+      ],
+      "financialEntries": [
+        {
+          "id": "fin-seed-1",
+          "date": "2026-11-30",
+          "kind": "expense",
+          "categoryOrSource": "labor",
+          "amount": 6500,
+          "description": "Weekly poultry house attendant wages",
+          "createdAt": "2026-11-30T16:00:00Z"
+        },
+        {
+          "id": "fin-seed-2",
+          "date": "2026-12-02",
+          "kind": "expense",
+          "categoryOrSource": "utilities",
+          "amount": 2400,
+          "description": "Water pumping & brooder lighting electricity",
+          "createdAt": "2026-12-02T11:30:00Z"
+        },
+        {
+          "id": "fin-seed-3",
+          "date": "2026-12-03",
+          "kind": "revenue",
+          "categoryOrSource": "Manure Sales",
+          "amount": 3200,
+          "description": "16 bags composted poultry manure sold to local grower",
+          "createdAt": "2026-12-03T14:15:00Z"
+        }
+      ],
+      "farmingType": "layers"
+    },
+    "kienyeji": {
+      "farmingType": "kienyeji",
+      "profile": {
+        "farmName": "Kijani Improved Kienyeji",
+        "location": "Githunguri, Kiambu County",
+        "farmSize": "2.0 Acres Free-Range · 2 Timber Coops",
+        "contactPhone": "+254 722 814 510",
+        "contactEmail": "kienyeji@kijanifarm.ke",
+        "establishmentDate": "2024-02-10",
+        "currency": "KES"
+      },
+      "flock": {
+        "flockName": "Improved Kari Kienyeji · Batch K-18",
+        "initialCount": 350,
+        "arrivalDate": "2026-07-04",
+        "events": [
+          {
+            "id": "k-ev-1",
+            "date": "2026-07-04",
+            "type": "arrival",
+            "quantity": 350,
+            "reason": "Day-old Kari Improved Kienyeji chicks from KALRO",
+            "createdAt": "2026-07-04T09:00:00Z"
+          },
+          {
+            "id": "k-ev-2",
+            "date": "2026-07-22",
+            "type": "mortality",
+            "quantity": 8,
+            "reason": "Early chick brooding losses",
+            "createdAt": "2026-07-22T08:00:00Z"
+          },
+          {
+            "id": "k-ev-3",
+            "date": "2026-11-21",
+            "type": "removal",
+            "quantity": 16,
+            "reason": "Sold mature cockerels from batch",
+            "createdAt": "2026-11-21T15:00:00Z"
+          }
+        ]
+      },
+      "activities": [
+        {
+          "id": "k-act-1",
+          "title": "Rotate free-range grazing paddock",
+          "description": "Move portable netting to East lucerne & kikuyu grass strip.",
+          "date": "2026-12-06",
+          "time": "08:00",
+          "completed": false,
+          "createdAt": "2026-12-05T08:00:00Z"
+        },
+        {
+          "id": "k-act-2",
+          "title": "Inspect nesting boxes & wood ash dust bath",
+          "description": "Refill diatomaceous earth / wood ash box for external parasite control.",
+          "date": "2026-12-08",
+          "time": "11:00",
+          "completed": false,
+          "createdAt": "2026-12-05T08:00:00Z"
+        },
+        {
+          "id": "k-act-3",
+          "title": "Chop kale & sukuma greens supplement",
+          "description": "Prepare afternoon green forage ration to boost yolk pigmentation.",
+          "date": "2026-12-04",
+          "time": "15:00",
+          "completed": true,
+          "createdAt": "2026-12-03T08:00:00Z"
+        }
+      ],
+      "dailyEggQuota": 210,
+      "eggRecords": [
+        {
+          "id": "k-egg-10",
+          "date": "2026-11-25",
+          "quota": 210,
+          "actualEggs": 182,
+          "notes": "",
+          "createdAt": "2026-11-25T09:00:00Z"
+        },
+        {
+          "id": "k-egg-9",
+          "date": "2026-11-26",
+          "quota": 210,
+          "actualEggs": 188,
+          "notes": "",
+          "createdAt": "2026-11-26T09:00:00Z"
+        },
+        {
+          "id": "k-egg-8",
+          "date": "2026-11-27",
+          "quota": 210,
+          "actualEggs": 194,
+          "notes": "",
+          "createdAt": "2026-11-27T09:00:00Z"
+        },
+        {
+          "id": "k-egg-7",
+          "date": "2026-11-28",
+          "quota": 210,
+          "actualEggs": 190,
+          "notes": "",
+          "createdAt": "2026-11-28T09:00:00Z"
+        },
+        {
+          "id": "k-egg-6",
+          "date": "2026-11-29",
+          "quota": 210,
+          "actualEggs": 198,
+          "notes": "",
+          "createdAt": "2026-11-29T09:00:00Z"
+        },
+        {
+          "id": "k-egg-5",
+          "date": "2026-11-30",
+          "quota": 210,
+          "actualEggs": 202,
+          "notes": "Free-range foraging strong; clean nest boxes",
+          "createdAt": "2026-11-30T09:00:00Z"
+        },
+        {
+          "id": "k-egg-4",
+          "date": "2026-12-01",
+          "quota": 210,
+          "actualEggs": 196,
+          "notes": "",
+          "createdAt": "2026-12-01T09:00:00Z"
+        },
+        {
+          "id": "k-egg-3",
+          "date": "2026-12-02",
+          "quota": 210,
+          "actualEggs": 205,
+          "notes": "",
+          "createdAt": "2026-12-02T09:00:00Z"
+        },
+        {
+          "id": "k-egg-2",
+          "date": "2026-12-03",
+          "quota": 210,
+          "actualEggs": 201,
+          "notes": "",
+          "createdAt": "2026-12-03T09:00:00Z"
+        },
+        {
+          "id": "k-egg-1",
+          "date": "2026-12-04",
+          "quota": 210,
+          "actualEggs": 208,
+          "notes": "",
+          "createdAt": "2026-12-04T09:00:00Z"
+        }
+      ],
+      "targetWeightGrams": 1950,
+      "weightRecords": [
+        {
+          "id": "k-wt-1",
+          "date": "2026-11-21",
+          "sampleSize": 20,
+          "avgWeightGrams": 1720,
+          "targetWeightGrams": 1750,
+          "notes": "20-week flock uniformity check",
+          "createdAt": "2026-11-21T10:00:00Z"
+        },
+        {
+          "id": "k-wt-2",
+          "date": "2026-12-02",
+          "sampleSize": 20,
+          "avgWeightGrams": 1860,
+          "targetWeightGrams": 1850,
+          "notes": "Point-of-lay body weight on target",
+          "createdAt": "2026-12-02T10:00:00Z"
+        }
+      ],
+      "sales": [
+        {
+          "id": "k-sale-egg-10",
+          "date": "2026-11-25",
+          "itemType": "Hen Eggs (Crates)",
+          "cratesSold": 6,
+          "pricePerCrate": 600,
+          "totalAmount": 3600,
+          "buyer": "Organic Farmers Market",
+          "notes": "Yellow-yolk kienyeji crates",
+          "createdAt": "2026-11-25T14:00:00Z"
+        },
+        {
+          "id": "k-sale-egg-8",
+          "date": "2026-11-27",
+          "itemType": "Hen Eggs (Crates)",
+          "cratesSold": 6,
+          "pricePerCrate": 600,
+          "totalAmount": 3600,
+          "buyer": "Organic Farmers Market",
+          "notes": "Yellow-yolk kienyeji crates",
+          "createdAt": "2026-11-27T14:00:00Z"
+        },
+        {
+          "id": "k-sale-bird-7",
+          "date": "2026-11-28",
+          "itemType": "Cockerels (Meat)",
+          "cratesSold": 8,
+          "pricePerCrate": 950,
+          "totalAmount": 7600,
+          "buyer": "Neighborhood Butcher & Direct",
+          "notes": "Mature cockerels (2.1 kg avg)",
+          "createdAt": "2026-11-28T16:30:00Z"
+        },
+        {
+          "id": "k-sale-egg-6",
+          "date": "2026-11-29",
+          "itemType": "Hen Eggs (Crates)",
+          "cratesSold": 6,
+          "pricePerCrate": 600,
+          "totalAmount": 3600,
+          "buyer": "Organic Farmers Market",
+          "notes": "Yellow-yolk kienyeji crates",
+          "createdAt": "2026-11-29T14:00:00Z"
+        },
+        {
+          "id": "k-sale-egg-4",
+          "date": "2026-12-01",
+          "itemType": "Hen Eggs (Crates)",
+          "cratesSold": 6,
+          "pricePerCrate": 600,
+          "totalAmount": 3600,
+          "buyer": "Organic Farmers Market",
+          "notes": "Yellow-yolk kienyeji crates",
+          "createdAt": "2026-12-01T14:00:00Z"
+        },
+        {
+          "id": "k-sale-bird-3",
+          "date": "2026-12-02",
+          "itemType": "Cockerels (Meat)",
+          "cratesSold": 8,
+          "pricePerCrate": 950,
+          "totalAmount": 7600,
+          "buyer": "Neighborhood Butcher & Direct",
+          "notes": "Mature cockerels (2.1 kg avg)",
+          "createdAt": "2026-12-02T16:30:00Z"
+        },
+        {
+          "id": "k-sale-egg-2",
+          "date": "2026-12-03",
+          "itemType": "Hen Eggs (Crates)",
+          "cratesSold": 6,
+          "pricePerCrate": 600,
+          "totalAmount": 3600,
+          "buyer": "Organic Farmers Market",
+          "notes": "Yellow-yolk kienyeji crates",
+          "createdAt": "2026-12-03T14:00:00Z"
+        }
+      ],
+      "feedPurchases": [
+        {
+          "id": "k-pur-1",
+          "date": "2026-11-24",
+          "feedType": "Kienyeji Mash",
+          "quantityKg": 350,
+          "totalCost": 17500,
+          "supplier": "Githunguri Agrovet",
+          "createdAt": "2026-11-24T10:00:00Z"
+        },
+        {
+          "id": "k-pur-2",
+          "date": "2026-12-02",
+          "feedType": "Kienyeji Mash",
+          "quantityKg": 180,
+          "totalCost": 9000,
+          "supplier": "Githunguri Agrovet",
+          "createdAt": "2026-12-02T11:00:00Z"
+        }
+      ],
+      "feedConsumptions": [
+        {
+          "id": "k-feed-con-10",
+          "date": "2026-11-25",
+          "feedType": "Kienyeji Mash",
+          "quantityKg": 34,
+          "notes": "Morning mash + afternoon greens & scratch grains",
+          "createdAt": "2026-11-25T17:30:00Z"
+        },
+        {
+          "id": "k-feed-con-9",
+          "date": "2026-11-26",
+          "feedType": "Kienyeji Mash",
+          "quantityKg": 34,
+          "notes": "Morning mash + afternoon greens & scratch grains",
+          "createdAt": "2026-11-26T17:30:00Z"
+        },
+        {
+          "id": "k-feed-con-8",
+          "date": "2026-11-27",
+          "feedType": "Kienyeji Mash",
+          "quantityKg": 34,
+          "notes": "Morning mash + afternoon greens & scratch grains",
+          "createdAt": "2026-11-27T17:30:00Z"
+        },
+        {
+          "id": "k-feed-con-7",
+          "date": "2026-11-28",
+          "feedType": "Kienyeji Mash",
+          "quantityKg": 34,
+          "notes": "Morning mash + afternoon greens & scratch grains",
+          "createdAt": "2026-11-28T17:30:00Z"
+        },
+        {
+          "id": "k-feed-con-6",
+          "date": "2026-11-29",
+          "feedType": "Kienyeji Mash",
+          "quantityKg": 34,
+          "notes": "Morning mash + afternoon greens & scratch grains",
+          "createdAt": "2026-11-29T17:30:00Z"
+        },
+        {
+          "id": "k-feed-con-5",
+          "date": "2026-11-30",
+          "feedType": "Kienyeji Mash",
+          "quantityKg": 34,
+          "notes": "Morning mash + afternoon greens & scratch grains",
+          "createdAt": "2026-11-30T17:30:00Z"
+        },
+        {
+          "id": "k-feed-con-4",
+          "date": "2026-12-01",
+          "feedType": "Kienyeji Mash",
+          "quantityKg": 34,
+          "notes": "Morning mash + afternoon greens & scratch grains",
+          "createdAt": "2026-12-01T17:30:00Z"
+        },
+        {
+          "id": "k-feed-con-3",
+          "date": "2026-12-02",
+          "feedType": "Kienyeji Mash",
+          "quantityKg": 34,
+          "notes": "Morning mash + afternoon greens & scratch grains",
+          "createdAt": "2026-12-02T17:30:00Z"
+        },
+        {
+          "id": "k-feed-con-2",
+          "date": "2026-12-03",
+          "feedType": "Kienyeji Mash",
+          "quantityKg": 34,
+          "notes": "Morning mash + afternoon greens & scratch grains",
+          "createdAt": "2026-12-03T17:30:00Z"
+        },
+        {
+          "id": "k-feed-con-1",
+          "date": "2026-12-04",
+          "feedType": "Kienyeji Mash",
+          "quantityKg": 34,
+          "notes": "Morning mash + afternoon greens & scratch grains",
+          "createdAt": "2026-12-04T17:30:00Z"
+        }
+      ],
+      "treatments": [
+        {
+          "id": "k-tr-1",
+          "name": "Newcastle HB1 + Infectious Bronchitis",
+          "type": "vaccination",
+          "ageValue": 7,
+          "ageUnit": "days",
+          "notes": "Eye drop administration at week 1.",
+          "estimatedCost": 1500,
+          "completed": true,
+          "actualDateAdministered": "2026-07-11",
+          "actualCost": 1500,
+          "createdAt": "2026-07-04T09:00:00Z"
+        },
+        {
+          "id": "k-tr-2",
+          "name": "Fowl Pox Wing-Web Vaccination",
+          "type": "vaccination",
+          "ageValue": 8,
+          "ageUnit": "weeks",
+          "notes": "Wing web stab inoculation.",
+          "estimatedCost": 2200,
+          "completed": true,
+          "actualDateAdministered": "2026-08-29",
+          "actualCost": 2100,
+          "createdAt": "2026-07-04T09:00:00Z"
+        },
+        {
+          "id": "k-tr-3",
+          "name": "Quarterly Deworming & Lasota Booster",
+          "type": "medication",
+          "ageValue": 156,
+          "ageUnit": "days",
+          "notes": "Levamisole dewormer followed by quarterly Newcastle eye-drop.",
+          "estimatedCost": 2400,
+          "completed": false,
+          "actualDateAdministered": null,
+          "actualCost": null,
+          "createdAt": "2026-07-04T09:00:00Z"
+        }
+      ],
+      "financialEntries": [
+        {
+          "id": "k-fin-1",
+          "date": "2026-12-01",
+          "kind": "expense",
+          "categoryOrSource": "labor",
+          "amount": 4500,
+          "description": "Paddock & coop caretaker weekly wage",
+          "createdAt": "2026-12-01T16:00:00Z"
+        }
+      ]
+    },
+    "broiler": {
+      "farmingType": "broiler",
+      "profile": {
+        "farmName": "Highland Broiler House",
+        "location": "Ruiru, Kiambu County",
+        "farmSize": "1,000-Bird Deep Litter House",
+        "contactPhone": "+254 733 490 218",
+        "contactEmail": "broilers@highlandpoultry.ke",
+        "establishmentDate": "2024-06-01",
+        "currency": "KES"
+      },
+      "flock": {
+        "flockName": "Cobb 500 Broilers · Cycle B-09",
+        "initialCount": 600,
+        "arrivalDate": "2026-11-03",
+        "events": [
+          {
+            "id": "b-ev-1",
+            "date": "2026-11-03",
+            "type": "arrival",
+            "quantity": 600,
+            "reason": "600 day-old Cobb 500 chicks placed in heated brooder",
+            "createdAt": "2026-11-03T08:00:00Z"
+          },
+          {
+            "id": "b-ev-2",
+            "date": "2026-11-07",
+            "type": "mortality",
+            "quantity": 7,
+            "reason": "Early chick transport & brooding stress",
+            "createdAt": "2026-11-07T09:00:00Z"
+          },
+          {
+            "id": "b-ev-3",
+            "date": "2026-11-22",
+            "type": "mortality",
+            "quantity": 4,
+            "reason": "Ascites / rapid growth culling",
+            "createdAt": "2026-11-22T14:00:00Z"
+          }
+        ]
+      },
+      "activities": [
+        {
+          "id": "b-act-1",
+          "title": "Raise hanging feeders to back height",
+          "description": "Adjust chain height to minimize finisher pellet spillage.",
+          "date": "2026-12-06",
+          "time": "08:00",
+          "completed": false,
+          "createdAt": "2026-12-05T08:00:00Z"
+        },
+        {
+          "id": "b-act-2",
+          "title": "Pre-harvest buyer weighing & crate booking",
+          "description": "Confirm slaughterhouse collection schedule for Day 40–42.",
+          "date": "2026-12-10",
+          "time": "10:00",
+          "completed": false,
+          "createdAt": "2026-12-05T08:00:00Z"
+        },
+        {
+          "id": "b-act-3",
+          "title": "Wet litter spot replacement",
+          "description": "Remove damp shavings around bell drinkers and top up dry sawdust.",
+          "date": "2026-12-04",
+          "time": "14:30",
+          "completed": true,
+          "createdAt": "2026-12-03T08:00:00Z"
+        }
+      ],
+      "dailyEggQuota": 0,
+      "eggRecords": [],
+      "targetWeightGrams": 2200,
+      "weightRecords": [
+        {
+          "id": "b-wt-1",
+          "date": "2026-11-10",
+          "sampleSize": 30,
+          "avgWeightGrams": 188,
+          "targetWeightGrams": 190,
+          "notes": "Week 1 brooding weight check",
+          "createdAt": "2026-11-10T08:30:00Z"
+        },
+        {
+          "id": "b-wt-2",
+          "date": "2026-11-17",
+          "sampleSize": 30,
+          "avgWeightGrams": 475,
+          "targetWeightGrams": 480,
+          "notes": "Week 2 check during starter-to-finisher transition prep",
+          "createdAt": "2026-11-17T08:30:00Z"
+        },
+        {
+          "id": "b-wt-3",
+          "date": "2026-11-24",
+          "sampleSize": 30,
+          "avgWeightGrams": 945,
+          "targetWeightGrams": 930,
+          "notes": "Week 3 growth slightly ahead of Cobb 500 curve",
+          "createdAt": "2026-11-24T08:30:00Z"
+        },
+        {
+          "id": "b-wt-4",
+          "date": "2026-12-01",
+          "sampleSize": 30,
+          "avgWeightGrams": 1530,
+          "targetWeightGrams": 1500,
+          "notes": "Week 4 strong finisher intake",
+          "createdAt": "2026-12-01T08:30:00Z"
+        },
+        {
+          "id": "b-wt-5",
+          "date": "2026-12-04",
+          "sampleSize": 30,
+          "avgWeightGrams": 1825,
+          "targetWeightGrams": 1780,
+          "notes": "Day 31 pre-harvest sample weigh-in",
+          "createdAt": "2026-12-04T08:30:00Z"
+        }
+      ],
+      "sales": [
+        {
+          "id": "b-sale-1",
+          "date": "2026-12-03",
+          "itemType": "Live Birds",
+          "cratesSold": 20,
+          "pricePerCrate": 580,
+          "totalAmount": 11600,
+          "buyer": "Ruiru Grill Suppliers (Early Harvest)",
+          "notes": "Early thinned heavy birds (~1.8 kg)",
+          "createdAt": "2026-12-03T11:00:00Z"
+        },
+        {
+          "id": "b-sale-2",
+          "date": "2026-12-04",
+          "itemType": "Dressed Birds",
+          "cratesSold": 15,
+          "pricePerCrate": 650,
+          "totalAmount": 9750,
+          "buyer": "Thika Road Butchery",
+          "notes": "Dressed whole birds (1.5 kg avg dressed)",
+          "createdAt": "2026-12-04T15:00:00Z"
+        }
+      ],
+      "feedPurchases": [
+        {
+          "id": "b-pur-1",
+          "date": "2026-11-03",
+          "feedType": "Broiler Starter Crumbs",
+          "quantityKg": 450,
+          "totalCost": 27900,
+          "supplier": "Pembe Feeds Depot",
+          "createdAt": "2026-11-03T10:00:00Z"
+        },
+        {
+          "id": "b-pur-2",
+          "date": "2026-11-26",
+          "feedType": "Broiler Finisher Pellets",
+          "quantityKg": 550,
+          "totalCost": 31900,
+          "supplier": "Pembe Feeds Depot",
+          "createdAt": "2026-11-26T11:00:00Z"
+        }
+      ],
+      "feedConsumptions": [
+        {
+          "id": "b-feed-con-10",
+          "date": "2026-11-25",
+          "feedType": "Broiler Finisher Pellets",
+          "quantityKg": 48,
+          "notes": "Ad-libitum hanging feeder refill",
+          "createdAt": "2026-11-25T17:00:00Z"
+        },
+        {
+          "id": "b-feed-con-9",
+          "date": "2026-11-26",
+          "feedType": "Broiler Finisher Pellets",
+          "quantityKg": 52,
+          "notes": "Ad-libitum hanging feeder refill",
+          "createdAt": "2026-11-26T17:00:00Z"
+        },
+        {
+          "id": "b-feed-con-8",
+          "date": "2026-11-27",
+          "feedType": "Broiler Finisher Pellets",
+          "quantityKg": 55,
+          "notes": "Ad-libitum hanging feeder refill",
+          "createdAt": "2026-11-27T17:00:00Z"
+        },
+        {
+          "id": "b-feed-con-7",
+          "date": "2026-11-28",
+          "feedType": "Broiler Finisher Pellets",
+          "quantityKg": 58,
+          "notes": "Ad-libitum hanging feeder refill",
+          "createdAt": "2026-11-28T17:00:00Z"
+        },
+        {
+          "id": "b-feed-con-6",
+          "date": "2026-11-29",
+          "feedType": "Broiler Finisher Pellets",
+          "quantityKg": 60,
+          "notes": "Ad-libitum hanging feeder refill",
+          "createdAt": "2026-11-29T17:00:00Z"
+        },
+        {
+          "id": "b-feed-con-5",
+          "date": "2026-11-30",
+          "feedType": "Broiler Finisher Pellets",
+          "quantityKg": 62,
+          "notes": "Ad-libitum hanging feeder refill",
+          "createdAt": "2026-11-30T17:00:00Z"
+        },
+        {
+          "id": "b-feed-con-4",
+          "date": "2026-12-01",
+          "feedType": "Broiler Finisher Pellets",
+          "quantityKg": 65,
+          "notes": "Ad-libitum hanging feeder refill",
+          "createdAt": "2026-12-01T17:00:00Z"
+        },
+        {
+          "id": "b-feed-con-3",
+          "date": "2026-12-02",
+          "feedType": "Broiler Finisher Pellets",
+          "quantityKg": 67,
+          "notes": "Ad-libitum hanging feeder refill",
+          "createdAt": "2026-12-02T17:00:00Z"
+        },
+        {
+          "id": "b-feed-con-2",
+          "date": "2026-12-03",
+          "feedType": "Broiler Finisher Pellets",
+          "quantityKg": 70,
+          "notes": "Ad-libitum hanging feeder refill",
+          "createdAt": "2026-12-03T17:00:00Z"
+        },
+        {
+          "id": "b-feed-con-1",
+          "date": "2026-12-04",
+          "feedType": "Broiler Finisher Pellets",
+          "quantityKg": 72,
+          "notes": "Ad-libitum hanging feeder refill",
+          "createdAt": "2026-12-04T17:00:00Z"
+        }
+      ],
+      "treatments": [
+        {
+          "id": "b-tr-1",
+          "name": "Newcastle HB1 + IB (Day 7)",
+          "type": "vaccination",
+          "ageValue": 7,
+          "ageUnit": "days",
+          "notes": "Drinking water administration after 2h withdrawal.",
+          "estimatedCost": 1800,
+          "completed": true,
+          "actualDateAdministered": "2026-11-10",
+          "actualCost": 1800,
+          "createdAt": "2026-11-03T08:00:00Z"
+        },
+        {
+          "id": "b-tr-2",
+          "name": "Gumboro (IBD) Primary (Day 14)",
+          "type": "vaccination",
+          "ageValue": 14,
+          "ageUnit": "days",
+          "notes": "Administered via cool chlorine-free water.",
+          "estimatedCost": 2100,
+          "completed": true,
+          "actualDateAdministered": "2026-11-17",
+          "actualCost": 2100,
+          "createdAt": "2026-11-03T08:00:00Z"
+        },
+        {
+          "id": "b-tr-3",
+          "name": "Newcastle Lasota Booster (Day 21)",
+          "type": "vaccination",
+          "ageValue": 21,
+          "ageUnit": "days",
+          "notes": "Booster against Newcastle disease.",
+          "estimatedCost": 1900,
+          "completed": true,
+          "actualDateAdministered": "2026-11-24",
+          "actualCost": 1850,
+          "createdAt": "2026-11-03T08:00:00Z"
+        },
+        {
+          "id": "b-tr-4",
+          "name": "Electrolyte & Vitamin Finisher Boost",
+          "type": "medication",
+          "ageValue": 34,
+          "ageUnit": "days",
+          "notes": "Pre-harvest heat stress electrolyte & vitamin C supplement (zero withdrawal).",
+          "estimatedCost": 1400,
+          "completed": false,
+          "actualDateAdministered": null,
+          "actualCost": null,
+          "createdAt": "2026-11-03T08:00:00Z"
+        }
+      ],
+      "financialEntries": [
+        {
+          "id": "b-fin-1",
+          "date": "2026-11-29",
+          "kind": "expense",
+          "categoryOrSource": "utilities",
+          "amount": 3200,
+          "description": "Brooder charcoal & house lighting electricity",
+          "createdAt": "2026-11-29T13:00:00Z"
+        },
+        {
+          "id": "b-fin-2",
+          "date": "2026-12-02",
+          "kind": "expense",
+          "categoryOrSource": "labor",
+          "amount": 5500,
+          "description": "Broiler house attendant weekly wages",
+          "createdAt": "2026-12-02T17:00:00Z"
+        }
+      ]
+    }
+  }
+}

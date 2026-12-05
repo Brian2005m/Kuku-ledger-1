@@ -1,0 +1,6 @@
+{
+  "name": "Kuku Ledger",
+  "description": "Poultry farm operations dashboard for tracking flock health, daily egg production, crate sales, feed inventory, vaccination schedules, and farm financials.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
